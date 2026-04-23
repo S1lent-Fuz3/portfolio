@@ -1,0 +1,509 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#pfp{
+  border-radius: 67px;
+  display: flex;
+align-items: center;
+text-align: center;
+
+}
+
+#profile {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 2px;
+  margin-bottom: 10px;
+}
+
+
+#btnGroup {
+  gap: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Navigation */
+nav {
+  background-color: #111;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  text-align: center;
+  
+}
+
+nav a,
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  
+}
+
+nav a {
+  margin: 0 10px;
+}
+
+.nav-links a {
+  margin-left: 20px;
+}
+
+nav a:hover,
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.nav-links{
+  display: flex;
+  column-gap: 50px;
+}
+
+#about-button{
+  display: flex;
+  column-gap: 40px;
+}
+
+/* General section styling */
+section {
+  padding: 80px 20px;
+  text-align: center;
+  border-top: 1px solid #111;
+}
+
+section p,
+section ul,
+.project {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+}
+
+h1,
+h2,
+h3 {
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+
+
+
+
+/* Home */
+#home {
+  background-color: #38007d;
+
+
+  display: flex;
+
+
+  color: white;
+  
+}
+
+#devPortfolio h2{
+text-align: center;
+display: flex;
+
+}
+
+
+
+/* About */
+#about {
+  background-color: #6f00ff5c;
+  border-style: solid;
+  border-color: #111;
+  
+}
+
+#about-background {
+  
+  text-align: left;
+  padding: 25px;
+  border-color: #111;
+  border-style: solid;
+  border-right: 0;
+  border-left: 0;
+  border-top: 0;
+  padding-top: 5px;
+}
+
+#about-background h2 {
+  font-size: 28px;
+  text-align: center;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+#JL {
+  
+  font-size: 25px;
+
+}
+
+#JLP{
+  
+  margin-bottom: 36px;
+  justify-content: center;
+  align-self: center;
+  align-content: center;
+  align-items: center;
+  margin-top: 10px;
+  display: flex;
+  
+}
+
+
+/* Skills + Interests */
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+#skills-background,
+#interests-background {
+  width: 48%;
+}
+
+#skills-background {
+  text-align: center;
+  padding-top: 44px;
+  padding-bottom: 24px;
+}
+
+#skills-background h2 {
+  font-size: 30px;
+  text-align: center;
+  
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+#interests-background {
+  text-align: center;
+  padding-top: 24px;
+  border-left: 0;
+  border-style: solid;
+  border-right: 0;
+  border-bottom: 0;
+  padding-bottom: 5px;
+}
+
+#interests-background h2 {
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+
+
+
+
+/* Projects */
+#projects {
+  background-color: #38007d;
+  color: white;
+}
+
+#projects h2 {
+  font-size: 30px;
+  text-align: center;
+  padding-bottom: 10px;
+  margin-top: 0;
+ 
+}
+
+#projectTitle {
+  text-align: center;
+  padding-top: 0cqh;
+  width: 100%;
+}
+
+.project {
+  background-color: white;
+  margin: 20px auto;
+  width: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  
+}
+
+.project a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  
+  font-weight: bold;
+}
+
+
+
+
+
+/* Contact */
+#contact {
+  background-color: #6f00ff5c;
+}
+
+
+
+
+
+/* Footer */
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Forms */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+form p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  font-size: 16px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+
+
+
+
+/* Buttons */
+button {
+  background-color: #111;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+.hero-button {
+  text-decoration: none;
+  color: white;
+}
+
+#contact h2{
+  font-size: 25px;
+  text-align: center;
+  padding-bottom: 12px;
+}
+
+
+
+/* Messages */
+.error-message {
+  color: red;
+}
+
+.success-message {
+  color: green;
+}
+
+
+
+
+
+.quiz {
+  text-align: center;
+  align-items: center;
+  align-self: center;
+margin-top: 55px;
+padding: 45px;
+ background-color: rgba(102, 18, 228, 0.814);
+ border-radius: 25px;
+  
+}
+
+.quiz h3 {
+  text-align: center;
+  font-size: 25px;
+}
+
+.quiz p {
+  text-align: center;
+}
+
+#quiz-button a {
+  text-decoration: none;
+  color: white;
+  
+}
+
+.mix {
+  text-align: center;
+  align-items: center;
+  align-self: center;
+  padding: 40px;
+  background-color: rgba(102, 18, 228, 0.814);
+  border-radius: 25px;;
+  margin-top: 53px;
+}
+
+.mix h3 {
+  text-align: center;
+  font-size: 25px;
+  ;
+}
+
+.mix p {
+  text-align: center;
+}
+
+#mix-button a {
+  text-decoration: none;
+  color: white;
+  ;
+}
+
+
+/* NavBuddy card */
+.navBuddy {
+  
+background-color: rgba(102, 18, 228, 0.814);;
+ 
+  display: flex;
+  flex-direction: column;
+border-radius: 25px;
+  text-align: center;
+  align-self: center;
+  align-items: center;
+margin-top: 44px;
+padding: 45px;
+ 
+  ;
+}
+
+.navBuddy h3 {
+  color: white;
+  font-size: 25px;
+  text-align: center;
+}
+
+.navBuddy p {
+  color: white;
+  
+  text-align: center;
+}
+
+.navBuddy a {
+  color: white;
+  text-decoration: none;
+}
+
+#navBuddy-button {
+ 
+  
+  text-decoration: none;
+}
+
+#navBuddy-button:hover {
+  background-color: rgba(128, 0, 128, 0.4);
+}
+
+#icons {
+  margin-top: 40px;
+  display: flex;
+  gap: 60px;
+  justify-content: center;
+}
+
+
+.hero-overlay h2{
+  font-size: 34px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .nav-links {
+    margin-top: 10px;
+  }
+
+  .nav-links a {
+    display: inline-block;
+    margin: 8px 10px;
+  }
+
+  .project {
+    width: 95%;
+  }
+
+  section {
+    padding: 60px 15px;
+  }
+
+  input,
+  textarea {
+    font-size: 15px;
+  }
+
+  .skills-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #skills-background,
+  #interests-background {
+    width: 100%;
+  }
+}
+
+
+
+
+
